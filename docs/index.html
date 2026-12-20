@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>10개에서 11개로 | Packing products</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css">
+<style>
+*{box-sizing:border-box}html{color-scheme:dark;--accent:#93e8c4;--muted:#c5bbcf;--line:#4a4255;--panel:#2d2836}
+body{margin:0;background:#211e28;color:#f3eff9;font:17px/1.65 Pretendard,system-ui,sans-serif;word-break:keep-all;overflow-wrap:break-word}
+main{width:min(100% - 40px,884px);margin:auto}nav,footer,.flex{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+nav,footer{padding:20px 0;font-size:15px;border-bottom:1px solid var(--line)}nav strong{letter-spacing:.08em;font-size:13px;color:var(--accent)}
+a{color:var(--accent);text-underline-offset:4px}button,nav a{cursor:pointer;border:1px solid var(--line);padding:8px 16px;border-radius:12px;font:inherit;line-height:1.35;font-weight:600;color:inherit;background:var(--panel);text-decoration:none}
+button:hover,nav a:hover{border-color:var(--accent)}:focus-visible{outline:3px solid #fff;outline-offset:3px}button[aria-pressed=true]{background:var(--accent);color:#153c34}
+h1,h2,h3{line-height:1.23;letter-spacing:-.032em;text-wrap:balance}h1{font-size:clamp(31px,5.2vw,51px);margin:39px 0 12px}h2{font-size:clamp(25px,3.7vw,35px);margin:0 0 16px}h3{font-size:24px;margin:8px 0}p{color:var(--muted);margin:8px 0 15px}p b{color:#fff}.lead{max-width:720px}
+article{margin:28px 0 42px;background:var(--panel);border:1px solid var(--line);border-radius:26px;padding:32px;display:grid;grid-template-columns:.9fr 1.1fr;gap:42px;align-items:center}
+#board{max-width:330px;margin:auto;width:100%;aspect-ratio:1}svg{display:block;width:100%;height:auto}#board svg{border-radius:10px;overflow:hidden;outline:2px solid #796d88}
+#actions{display:flex;gap:8px;margin-bottom:23px}#actions button{min-width:86px}label,.small,footer{font-size:15px;color:var(--muted)}
+input{accent-color:var(--accent);width:100%;height:30px;cursor:pointer;margin:6px 0 0}output{font-weight:700;color:var(--accent);font-variant-numeric:tabular-nums}
+#opts{display:grid;grid-template-columns:repeat(8,1fr);gap:5px;margin:8px 0}#opts button{padding:4px;border-radius:6px}#opts button[aria-pressed=true]{outline:2px solid var(--accent)}
+section{margin:0 auto;padding:38px 0;border-top:1px solid var(--line)}.pair{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:20px 0}figure{margin:0;padding:20px 10px;background:var(--panel);border-radius:18px;text-align:center}figure svg{width:min(100%,180px);margin:0 auto 15px}figcaption{line-height:1.5;font-size:16px}figcaption b{display:block;color:#ffda99}
+footer{border-top:1px solid var(--line);padding:26px 0 44px;border-bottom:0}
+@media(max-width:700px){article{grid-template-columns:1fr;gap:18px;padding:22px;margin:20px 0 32px}#board{max-width:240px}#actions{margin:0 0 16px}#actions button{flex:1}h1{margin-top:26px}body{font-size:16px}section{padding:26px 0}.pair{gap:10px}figcaption{font-size:14px}#opts{grid-template-columns:repeat(4,1fr);gap:10px}figure{padding:14px 10px}nav{padding:14px 0}}
+</style></head><body><main>
+<nav><strong>PACKING PRODUCTS</strong><a href="?lang=en" id="lang">English</a></nav>
+<h1 id="title"></h1><p class="lead" id="intro"></p>
+<article><div id="board" role="img"></div><div>
+<div id="actions"><button id="ten"></button><button id="eleven"></button></div>
+<h3 id="result" aria-live="polite"></h3><p id="explain"></p>
+<div id="slide"><div class="flex"><label for="offset" id="label"></label><output id="units" for="offset"></output></div>
+<input type="range" id="offset" min="0" max="200" value="0" step="1"></div>
+<div id="choose" hidden><div class="flex"><span id="pick" class="small"></span><output id="layout" aria-live="polite"></output></div><div id="opts"></div></div>
+</div></article>
+<section><h2 id="why"></h2><p id="how"></p><div class="pair"><figure id="corner"></figure><figure id="row"></figure></div><p id="win"></p></section>
+<section><h2 id="cut"></h2><p id="line"></p><p id="logic"></p></section>
+<section><h2 id="more"></h2><p id="law"></p><p id="scale"></p><p id="scope"></p><div class="flex"><a href="https://github.com/yeohj0710/packing-products/releases/latest/download/packing.pdf" id="pdf"></a><a href="https://github.com/yeohj0710/packing-products">GitHub ↗</a></div></section>
+<footer>H. J. Yeo<br>College of Pharmacy, Yonsei University<span id="credit"></span></footer></main>
+<script>
+const $=id=>document.getElementById(id), en=new URLSearchParams(location.search).get('lang')==='en', tr=(k,e)=>en?e:k;
+document.documentElement.lang=en?'en':'ko';
+if(en){$('lang').textContent='한국어';$('lang').href='?lang=ko'}
+const copy={
+ title:['한 조각 더 넣으면 왜 못 움직일까?','Why does one more square stop all movement?'],
+ intro:['한 변이 24인 상자에 정사각형을 넣어 보세요. 크기는 마음대로 정해도 돼요. 상자와 나란히 놓고 서로 겹치지 않게 하세요. 각 조각의 한 변 길이를 전부 곱한 값이 점수예요.','Fit squares into a tray 24 units wide. Choose their sizes, keep the edges parallel and avoid overlap. Multiply one side length from each piece to get your score.'],
+ ten:['10개','10 pieces'],eleven:['11개','11 pieces'],label:['화살표 조각을 위로 밀기','Lift the marked square'],pick:['배치 선택','Choose a layout'],
+ why:['더 꽉 채우면 이길까요?','Does covering more of the tray help?'],
+ how:['한 변이 8인 정사각형 9개로 시작해요. 한 조각을 작은 조각 두 개로 바꿔도, 한 줄을 네 개로 바꿔도 총 10개가 됩니다. 숫자는 각 조각의 한 변 길이예요.','Start with nine squares of side 8. Split a corner into two smaller squares or replace an entire row with four. Either way you get ten pieces. The numbers show side lengths.'],
+ win:['두 그림에서 한 변이 8인 조각 여섯 개는 같아요. 남은 네 개만 곱해 볼까요? 왼쪽은 8 × 8 × 4 × 4 = 1,024이고, 오른쪽은 6 × 6 × 6 × 6 = 1,296이에요. <b>빈 곳이 더 많은 오른쪽이 26.6% 앞서요.</b>','Cancel six shared pieces of side 8. The left has 8 × 8 × 4 × 4 = 1,024 left over. The right has 6 × 6 × 6 × 6 = 1,296. <b>The layout with more empty space scores 26.6% higher.</b>'],
+ cut:['11개일 때 딱 8가지인 이유','Why only eight ways with eleven?'],
+ line:['먼저 논문에서 어떤 크기로 놓아야 최고점을 얻는지 증명했어요. 한 변이 9인 조각 네 개와 6인 조각 일곱 개예요. 넓이를 더하면 상자 넓이인 576과 같아서 빈틈이 없어요.','The proof first pins down the winning sizes. Four squares of side 9 and seven of side 6 cover 576 square units, exactly the area of the tray.'],
+ logic:['이제 조각의 경계를 피해 가로로 선을 그어 보세요. 길이 24를 만들려면 6을 네 번 더하거나 9 두 개와 6 하나를 더해야 해요. 세로도 마찬가지예요. 이 조건으로 가능한 배치를 좁히면 주황색 조각이 L자나 T자로만 모여요. 각각 네 방향이니 총 여덟 가지예요. 논문 2쪽에 그림이, 6쪽에 전체 증명이 있어요.','Draw a horizontal line away from the edges. To make 24 you need four 6s or two 9s and one 6. The same rule holds vertically. Following both constraints forces the orange pieces into an L or a T. Each turns four ways. See page 2 for the picture and page 6 for the proof.'],
+ more:['이 규칙은 어디까지 통할까요?','How far does this pattern go?'],
+ law:['한 줄에 두 개 이상인 정사각형 격자에서 시작하면 언제나 같아요. 한 개 더 넣으면 최고점을 얻는 배치가 무한히 많아요. 두 개 더 넣으면 <b>한 줄의 원래 개수에서 1을 빼고 4를 곱한 만큼</b>만 남아요. 상자를 돌리거나 뒤집어 위치가 달라지면 따로 셌어요.','Start with any square grid at least two pieces wide. Add one piece and infinitely many layouts win. Add two instead and the count is <b>four times the original row length minus four</b>. We count rotations and reflections separately when they change the layout.'],
+ scale:['예를 들어 8줄에 8개씩 놓으면 64개예요. 65개일 때는 가로세로를 72칸으로 나눈 격자에 맞춰도 최고점 배치가 1억 6천만 가지를 넘어요. 66개일 때는 위치를 자유롭게 골라도 28가지뿐이에요.','An eight-by-eight grid holds 64 pieces. At 65, even a grid with 72 steps per side admits over 160 million winners. At 66, even with continuous positions there are only 28.'],
+ scope:['좋은 배치 하나를 찾는 것보다 까다로운 건 그보다 더 좋은 배치가 없다는 점과 동점인 경우를 빠짐없이 밝히는 일이에요. 조각을 비스듬하게 놓아도 같은 결론이 나오는지는 아직 몰라요.','Finding a good layout is a start. The challenge is to rule out every better one and describe every tie. The result covers only squares parallel to the tray.'],
+ pdf:['그림으로 시작하는 영문 논문 읽기 ↗','Read the illustrated paper ↗'],credit:['OpenAI Codex 활용 연구, 동료 심사 전','Preprint prepared with OpenAI Codex']
+};
+for(const [id,pair] of Object.entries(copy))$(id).innerHTML=tr(...pair);
+document.title=$('title').textContent+' | Packing products';
+const tile=(x,y,s,mark=false)=>'<g '+(mark?'id="movable"':'')+'><rect x="'+x+'" y="'+y+'" width="'+s+'" height="'+s+'" stroke="#211e28" stroke-width=".18" fill="'+(s>6?'#9edbcd':mark?'#ffad65':'#ffd497')+'"/><text x="'+(x+s/2)+'" y="'+(y+s/2+.54)+'" fill="#24313a" font-size="1.6" text-anchor="middle" font-weight="700">'+(mark?'↕':s)+'</text></g>';
+const svg=g=>'<svg aria-hidden="true" viewBox="0 0 24 24" style="background:#433950">'+g+'</svg>';
+function ten(corner=false,mark=false){
+ let g='';for(const x of [0,8,16])for(const y of corner?[8,16]:[0,16])g+=tile(x,y,8);
+ if(corner)return svg(g+tile(0,0,8)+tile(8,0,8)+tile(16,4,4)+tile(20,4,4));
+ for(const x of [0,6,12,18])g+=tile(x,x===6?10:9,6,x===6&&mark);
+ return svg(g);
+}
+function eleven(i,thumb=false){
+ let g='';for(const x of i<4?[0,9]:[0,15])for(const y of [6,15])g+=tile(x,y,9);
+ for(let j=0;j<4;j++){g+=tile(6*j,0,6);if(j<3)g+=tile(i<4?18:9,6+6*j,6)}
+ if(!thumb)g=g.replaceAll('<text ', '<text style="transform-box:fill-box;transform-origin:center;transform:rotate('+(-90*(i%4))+'deg)" ');
+ if(thumb)g=g.replace(/<text.*?<\/text>/g,'');
+ return svg('<g transform="rotate('+90*(i%4)+' 12 12)">'+g+'</g>');
+}
+$('corner').innerHTML=ten(true)+'<figcaption>'+tr('한 조각 교체<b>넓이 544</b>','Split one corner<b>Area 544</b>')+'</figcaption>';
+$('row').innerHTML=ten()+'<figcaption>'+tr('한 줄 교체<b>넓이 528</b>','Replace one row<b>Area 528</b>')+'</figcaption>';
+let index=0;
+function pick(i){
+ index=i;$('board').innerHTML=eleven(i);$('layout').textContent=(i<4?'L':'T')+'  '+(i+1)+' / 8';
+ $('board').setAttribute('aria-label',tr('11개 배치 ','Layout of eleven squares ')+$('layout').textContent);
+ Array.from($('opts').children).forEach((b,j)=>b.setAttribute('aria-pressed',i===j));
+}
+for(let i=0;i<8;i++){const b=document.createElement('button');b.innerHTML=eleven(i,true);b.setAttribute('aria-label',tr('배치 ','Layout ')+(i+1));b.onclick=()=>pick(i);$('opts').append(b)}
+function move(){
+ const n=Number($('offset').value)/100;$('units').textContent=n.toFixed(2)+' / 2';
+ $('movable').setAttribute('transform','translate(0 '+(-n)+')');
+}
+function show(rigid){
+ $('ten').setAttribute('aria-pressed',!rigid);$('eleven').setAttribute('aria-pressed',rigid);
+ $('slide').hidden=rigid;$('choose').hidden=!rigid;
+ $('result').textContent=rigid?tr('최고점 배치는 8가지','Only eight winning layouts'):tr('최고점 배치가 무한히 많아요','Infinitely many winning layouts');
+ $('explain').textContent=rigid?tr('빈틈이 없어요. 아래에서 주황색 조각이 L자와 T자로 모이는 여덟 가지 배치를 열어 보세요.','There is no room to slide. Choose a layout to see the four L shapes and four T shapes.'):tr('가운데 줄의 높이는 8, 조각의 높이는 6이에요. 남은 2만큼 움직여도 크기가 그대로라 최고점은 같아요.','The gap is 8 units high and the square is 6. Slide it by up to 2 units. Its size stays the same, so the score stays at the maximum.');
+ if(rigid)pick(index);else{$('board').innerHTML=ten(false,true);$('board').setAttribute('aria-label',tr('가운데 네 조각 중 하나가 위아래로 움직이는 배치','One of four small squares slides up and down'));move()}
+}
+$('offset').oninput=move;$('ten').onclick=()=>show(false);$('eleven').onclick=()=>show(true);show(false);
+</script></body></html>

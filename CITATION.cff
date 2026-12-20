@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Please cite the illustrated preprint and its companion materials."
+title: "From sliding squares to rigid tilings: Maximizing the product of side lengths in a square"
+authors:
+  - family-names: "Yeo"
+    given-names: "H. J."
+    affiliation: "College of Pharmacy, Yonsei University, Incheon, Republic of Korea"
+version: "1.0.0"
+date-released: 2026-12-20
+repository-code: "https://github.com/yeohj0710/packing-products"
+preferred-citation:
+  type: unpublished
+  title: "From sliding squares to rigid tilings: Maximizing the product of side lengths in a square"
+  authors:
+    - family-names: "Yeo"
+      given-names: "H. J."
+  year: 2026
+  url: "https://github.com/yeohj0710/packing-products/releases/tag/v1.0.0"

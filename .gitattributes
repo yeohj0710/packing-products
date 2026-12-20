@@ -1,0 +1,7 @@
+* text=auto eol=lf
+archive/** -text
+plus/** -text
+checks/seven/digits.txt -text
+*.gif binary
+*.pdf binary
+*.png binary
