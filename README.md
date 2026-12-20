@@ -2,7 +2,7 @@
 
 **Ten squares can slide. Eleven have only eight winning layouts. Why?**
 
-[Try the puzzle](https://yeohj0710.github.io/packing-products/?lang=en) · [한국어 체험](https://yeohj0710.github.io/packing-products/) · [한국어 해설](README.ko.md) · [Illustrated paper (PDF)](paper/packing.pdf) · [LaTeX](paper/packing.tex)
+[Try the puzzle](https://yeohj0710.github.io/packing-products/?lang=en) · [한국어 체험](https://yeohj0710.github.io/packing-products/) · [한국어 해설](README.ko.md) · [Illustrated paper (PDF)](paper/packing.pdf) · [한국어 논문](paper/packing-ko.pdf) · [LaTeX](paper/packing.tex)
 
 H. J. Yeo  
 College of Pharmacy, Yonsei University, Incheon, Republic of Korea  
@@ -55,9 +55,11 @@ The script checks the original manifest, product examples, algebraic identities,
 
 The benchmark improvements are separate from the infinite families. They establish attainable scores, with some comparisons based on rounded published entries. See the individual notes for the scope of any optimality proof.
 
+[Research window and usage data](METHODS.md) cover the original twelve bundles, with a four-hour upper bound including interleaved work.
+
 ## Attribution and corrections
 
 H. J. Yeo directed the project. OpenAI Codex contributed substantially to exploration, proofs, code, illustrations and writing. Claude reviewed earlier proof notes. The author affiliation identifies the author only. Please report a gap with the page, claim and a counterexample or missing step in [Issues](https://github.com/yeohj0710/packing-products/issues).
 
 **Suggested citation**  
-H. J. Yeo (2026). *From sliding squares to rigid tilings. Maximizing the product of side lengths in a square*. [Preprint and companion materials, v1.0.0](https://github.com/yeohj0710/packing-products/releases/tag/v1.0.0).
+H. J. Yeo (2026). *From sliding squares to rigid tilings. Maximizing the product of side lengths in a square*. [Preprint and companion materials, v1.1.0](https://github.com/yeohj0710/packing-products/releases/tag/v1.1.0).

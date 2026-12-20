@@ -35,4 +35,6 @@ A timestamp can establish that the digest existed by that time. It cannot establ
 
 Run `tectonic paper/packing.tex` from the root. All figures use TikZ inside the source. The build may fetch standard TeX packages. The PDF has eight pages. The two PNG files in paper are previews of Figures 1 and 3.
 
+For Korean, obtain the static Pretendard Regular and Bold OTF files from the [Pretendard project](https://github.com/orioncactus/pretendard). Place Pretendard-Regular.otf and Pretendard-Bold.otf in paper/fonts/ and run `tectonic paper/packing-ko.tex`. The prebuilt PDFs embed the fonts. Both editions have the same eight-page structure.
+
 Open docs/index.html directly for Korean or append `?lang=en` for English. The example uses inline SVG and JavaScript. It works offline with fallback fonts. The web version optionally loads the Pretendard stylesheet from jsDelivr.

@@ -1,6 +1,6 @@
 # 정사각형 하나를 더 넣으면 왜 움직일 수 없을까?
 
-[직접 움직여 보기](https://yeohj0710.github.io/packing-products/) | [그림으로 시작하는 영문 논문](paper/packing.pdf) | [English](README.md)
+[직접 움직여 보기](https://yeohj0710.github.io/packing-products/) | [한국어 논문](paper/packing-ko.pdf) | [영문 논문](paper/packing.pdf) | [한국어 원본](paper/packing-ko.tex) | [English](README.md)
 
 한 변이 24인 정사각형 상자가 있어요. 안에 넣을 정사각형의 크기는 마음대로 정할 수 있어요. 변은 상자와 나란하게 맞추고 조각끼리 겹치지 않게 놓아요. **각 조각에서 한 변씩 골라 길이를 모두 곱하면 점수**가 됩니다.
 
@@ -43,5 +43,7 @@ B가 더 적게 덮는데도 점수는 약 26.6% 높아요. 너무 작은 조각
 ## 연구 자료
 
 [프리드먼의 원문](https://erich-friedman.github.io/mathmagic/1219.html)에 작은 사례의 점수가 이미 실려 있어요. [Baek, Koizumi, Ueoro의 연구](https://arxiv.org/abs/2411.07274)는 변 길이의 합에 관한 근거를 제공해요. [검증 방법](REPRODUCE.md)과 [이전 증명 자료](archive/README.txt)도 공개했어요.
+
+[연구 시간과 모델 사용량](METHODS.md)에서 처음 12묶음을 만든 구간과 집계 방법을 확인할 수 있어요. 다른 작업을 포함해 4시간 이내였어요.
 
 H. J. Yeo, 연세대학교 약학대학. 수학 탐색, 증명, 코드와 원고 작성에 OpenAI Codex를 활용했고 Claude로 이전 증명 원고를 검토했어요. 아직 외부 동료 심사를 받지 않았고 세계 최초라고 주장하지 않아요.
