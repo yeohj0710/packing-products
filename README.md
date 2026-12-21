@@ -1,5 +1,7 @@
 # From sliding squares to rigid tilings
 
+Related preprint on the sum of side lengths (21 December 2026) | [One tilted square and the sum of side lengths](side-sum/README.md).
+
 **Ten squares can slide. Eleven have only eight winning layouts. Why?**
 
 [Try the puzzle](https://yeohj0710.github.io/packing-products/?lang=en) · [한국어 체험](https://yeohj0710.github.io/packing-products/) · [한국어 해설](README.ko.md) · [Illustrated paper (PDF)](paper/packing.pdf) · [한국어 논문](paper/packing-ko.pdf) · [LaTeX](paper/packing.tex)

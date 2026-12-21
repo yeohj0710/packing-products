@@ -1,5 +1,7 @@
 # 정사각형 하나를 더 넣으면 왜 움직일 수 없을까?
 
+후속 연구에서는 [한 조각을 돌리면 변 길이의 합이 얼마나 커지는지](side-sum/README.md) 살펴봤습니다. [영문 논문](side-sum/SideSum-EN-HJ-Yeo.pdf)에는 두 가지 배치와 각도별 증명이 있습니다.
+
 [직접 움직여 보기](https://yeohj0710.github.io/packing-products/) | [한국어 논문](paper/packing-ko.pdf) | [영문 논문](paper/packing.pdf) | [한국어 원본](paper/packing-ko.tex) | [English](README.md)
 
 한 변이 24인 정사각형 상자가 있어요. 안에 넣을 정사각형의 크기는 마음대로 정할 수 있어요. 변은 상자와 나란하게 맞추고 조각끼리 겹치지 않게 놓아요. **각 조각에서 한 변씩 골라 길이를 모두 곱하면 점수**가 됩니다.
