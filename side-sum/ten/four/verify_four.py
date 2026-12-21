@@ -73,6 +73,17 @@ def examples_and_constants():
     budget = Fraction(3, 4)-s*s-(2-s)**2/5
     waste = Fraction(5, 16)*s*s*(v*v-1)
     check(budget-waste == Fraction(-2815782211, 92106320000000), 'cutoff')
+    # After denominators are cleared, each side has degree at most four.
+    # Agreement at five distinct points proves the polynomial identity.
+    delta = Fraction(1, 12)
+    for x in (-1, 0, 1, 2, 3):
+        s = Fraction(x+4, 12)
+        v = s/(s-delta)
+        difference = ((2+delta-s)**2/5+s*s+Fraction(5, 16)*s*s*(v*v-1)
+                      - Fraction(3, 4))
+        check(1658880*(s-delta)**2*difference ==
+              96*x**4+594*x**3+943*x*x+88*x+64, 'quartic expansion')
+    check(943-594 == 349 and 88**2 < 4*349*64, 'quadratic lower bound')
 
 
 def main():

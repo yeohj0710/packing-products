@@ -50,7 +50,7 @@ The picture uses a tray of side twelve. The three rows have heights three, four 
 \[
  \boxed{\quad 1/6<s<573/1000.\quad}
 \]
-This uses our earlier grid obstruction [2]. The intermediate range and multiple rotations remain open here.
+Using our earlier grid obstruction [2], we also show that the one-tilt total is always strictly below \(37/12\). The exact maximum and the case of several tilts remain open here.
 
 \newpage
 \section{Four starting configurations}
@@ -146,6 +146,34 @@ If \(s\ge573/1000\), substitute the lower bound for \(v\) from Section 3. The re
  -\frac{2815782211}{92106320000000}<0 .
 \]
 This proves the claimed upper cutoff. \hfill\(\square\)
+
+\newpage
+\section{A uniform bound with one tilt}
+\textbf{Theorem 2.} With nine parallel squares and one square at an arbitrary angle, the sum \(S\) of the ten side lengths in the unit square satisfies
+\[
+   S<\frac{37}{12}.
+\]
+The easy area bound is \(\sqrt{10}\). Both bounds exceed three, the value attained without any tilt.
+
+\textbf{Proof.} Suppose \(S\ge 3+\delta\) with \(\delta=1/12\). By [2] there is a four-chain. Theorem 1 yields
+\[
+ s\ge 3+\delta-17/6=1/4 .
+\]
+Replace the tilted piece by the single inscribed parallel square of side \(s/v\) from Section 3. The ten-piece parallel bound [1] gives \(S-s+s/v\le3\), hence
+\[
+ v\ge\frac{s}{s-\delta}.
+\]
+The area cost of the four-chain and the other five parallel pieces is at least \(1/4+(2+\delta-s)^2/5\), by the same minimization as in Section 3. Add the area of \(T\) and the compulsory empty area from Section 4. Feasibility requires
+\[
+ \frac{(2+\delta-s)^2}{5}+s^2+
+ \frac5{16}s^2\left[\left(\frac{s}{s-\delta}\right)^2-1\right]
+ \le\frac34 .
+\]
+Set \(x=12s-4\ge-1\). Subtract \(3/4\) from the left and multiply by \(1{,}658{,}880(s-\delta)^2\). Expansion gives
+\[
+ 96x^4+594x^3+943x^2+88x+64 .
+\]
+Since \(x^3\ge-x^2\), this is at least \(349x^2+88x+64>0\) by its negative discriminant. This contradiction proves the bound. \hfill\(\square\)
 
 \newpage
 \section{Scope and references}

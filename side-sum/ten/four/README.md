@@ -12,7 +12,9 @@ To see the lower bound, take a tray of side twelve. Place four squares of side t
 
 Add a square of side $s$ that may rotate. If the ten sides sum to more than three, the [grid obstruction](../README.md) requires a four-chain among the nine parallel pieces. The new bound therefore gives $s>1/6$. A separate argument bounding empty area around the tilted piece gives $s<573/1000$.
 
-These are necessary conditions. We do not settle the intermediate range, or arbitrary rotations. The sharpness claim applies only to the nine-piece theorem.
+**The sum is strictly below 37/12 for every one-tilt packing.** Section 5 combines the new four-chain theorem with an inscribed square and an empty-area estimate. The maximum in this class lies between 3 (attained by a parallel layout) and 37/12 (excluded).
+
+We do not settle the intermediate range of side lengths or arbitrary rotations. The sharpness claim applies only to the nine-piece theorem.
 
 ## Checking the result
 
