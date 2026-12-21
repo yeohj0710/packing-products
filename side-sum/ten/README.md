@@ -24,6 +24,8 @@ For a one-tilt total greater than three, **all** of the following are necessary.
 
 We do not settle the remaining one-tilt cases or arbitrary rotations. The count of branches below concerns only the grid theorem.
 
+For **independent rotations**, the [boundary argument](walls/README.md) bounds the four smallest tilts in any improvement. For example, if every piece is tilted at least 12 degrees, the sum is at most three.
+
 ## Reproduction
 
 Run `python verify.py` in this directory with Python 3.9 or newer. No solver, network or third-party library is required. Expected output follows.

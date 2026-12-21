@@ -14,6 +14,8 @@ For $k^2+1$ squares in a unit square, the parallel maximum of the sum of their s
 
 **Ten squares remain a separate question.** Section 5 treats a restricted arrangement. Our [grid obstruction](ten/README.md) and [sharp four-chain bound](ten/four/README.md) imply that a one-tilt improvement requires a tilted side strictly between 1/6 and 0.573. The general ten-square question and the least threshold for the all-angle statement remain open in our work.
 
+The [boundary estimates for arbitrary rotations](ten/walls/README.md) restrict the four smallest angles for ten pieces. For large grids they also give a lower bound on how many pieces must lie nearly parallel and close to the walls.
+
 ## Attribution and comparison
 
 | Source | What was already known or reported |
