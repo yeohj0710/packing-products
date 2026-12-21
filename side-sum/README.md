@@ -12,7 +12,7 @@ For $k^2+1$ squares in a unit square, the parallel maximum of the sum of their s
 * For $k\ge16$, every prescribed angle between 0 and 45 degrees works, excluding zero and including 45 degrees. Sections 3 and 4 cover slopes on either side of $1/2$. They overlap at that slope. No continuous motion between the two layouts is assumed.
 * If $f(n)$ allows arbitrary orientations, the first construction yields $\liminf_{k\to\infty} k(f(k^2+1)-k)\ge19208/1589345>0.012$. This is a lower bound.
 
-**Ten squares remain a separate question.** Section 5 treats a restricted arrangement. Our [follow-up proof with exact certificates](ten/README.md) excludes every one-tilt improvement when the tilted side is at most 1/12, and every one where the nine parallel pieces have no chain of four. The general ten-square question and the least threshold for the all-angle statement remain open in our work.
+**Ten squares remain a separate question.** Section 5 treats a restricted arrangement. Our [grid obstruction](ten/README.md) and [sharp four-chain bound](ten/four/README.md) imply that a one-tilt improvement requires a tilted side strictly between 1/6 and 0.573. The general ten-square question and the least threshold for the all-angle statement remain open in our work.
 
 ## Attribution and comparison
 

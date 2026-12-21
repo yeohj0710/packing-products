@@ -20,7 +20,7 @@ For a one-tilt total greater than three, **all** of the following are necessary.
 
 * The longest chain among the nine has length four.
 * Any two such four-chains share a piece, even if the axes differ.
-* The tilted side satisfies $1/12 < s < (1+\sqrt{5/8})/3$.
+* The tilted side satisfies $1/6 < s < 573/1000$ by the [follow-up four-chain bound and area estimate](four/README.md). These improve both endpoints in the original six-page note above.
 
 We do not settle the remaining one-tilt cases or arbitrary rotations. The count of branches below concerns only the grid theorem.
 
