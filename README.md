@@ -1,5 +1,7 @@
 # From sliding squares to rigid tilings
 
+**These results are now also in [ai-found-math](https://github.com/yeohj0710/ai-found-math)**, one place for all 31 AI-found studies, with a status table for each. The proofs were found by an AI, GPT-6.3 Astra. No human expert has reviewed them. This repository stays as the original record.
+
 Related preprint on the sum of side lengths (21 December 2026) | [One tilted square and the sum of side lengths](side-sum/README.md).
 
 **Ten squares can slide. Eleven have only eight winning layouts. Why?**
@@ -62,6 +64,10 @@ The benchmark improvements are separate from the infinite families. They establi
 ## Attribution and corrections
 
 H. J. Yeo directed the project. OpenAI Codex contributed substantially to exploration, proofs, code, illustrations and writing. Claude reviewed earlier proof notes. The author affiliation identifies the author only. Please report a gap with the page, claim and a counterexample or missing step in [Issues](https://github.com/yeohj0710/packing-products/issues).
+
+## License
+
+Papers, text and figures: [CC BY 4.0](LICENSE). Code: [MIT](LICENSE-CODE). Exceptions: [NOTICE](NOTICE.md). You may correct, extend and publish any of this, including a verified version under your own name.
 
 **Suggested citation**  
 H. J. Yeo (2026). *From sliding squares to rigid tilings. Maximizing the product of side lengths in a square*. [Preprint and companion materials, v1.1.0](https://github.com/yeohj0710/packing-products/releases/tag/v1.1.0).
