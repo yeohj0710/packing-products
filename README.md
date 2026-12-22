@@ -67,7 +67,7 @@ H. J. Yeo directed the project. OpenAI Codex contributed substantially to explor
 
 ## License
 
-Papers, text and figures: [CC BY 4.0](LICENSE). Code: [MIT](LICENSE-CODE). Exceptions: [NOTICE](NOTICE.md). You may correct, extend and publish any of this, including a verified version under your own name.
+Papers, text and figures: [CC BY 4.0](LICENSE). Code: [MIT](LICENSE-CODE). Exceptions: [NOTICE](NOTICE.md). You may use, correct and extend any of this, as long as you credit HyeongJun Yeo (H. J. Yeo), College of Pharmacy, Yonsei University, and link to the original.
 
 **Suggested citation**  
 H. J. Yeo (2026). *From sliding squares to rigid tilings. Maximizing the product of side lengths in a square*. [Preprint and companion materials, v1.1.0](https://github.com/yeohj0710/packing-products/releases/tag/v1.1.0).

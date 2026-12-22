@@ -52,4 +52,4 @@ H. J. Yeo, 연세대학교 약학대학. 수학 탐색, 증명, 코드와 원고
 
 ## 이용 허락
 
-논문, 글, 그림은 [CC BY 4.0](LICENSE), 코드는 [MIT](LICENSE-CODE)예요. [예외 목록](NOTICE.md)도 확인해 주세요. 다른 연구까지 모은 저장소는 [ai-found-math](https://github.com/yeohj0710/ai-found-math)예요.
+논문, 글, 그림은 [CC BY 4.0](LICENSE), 코드는 [MIT](LICENSE-CODE)예요. 출처로 여형준(H. J. Yeo), 연세대학교 약학대학과 원문 주소를 밝히면 누구든지 쓰고, 고치고, 넓힐 수 있어요. [예외 목록](NOTICE.md)도 확인해 주세요. 다른 연구까지 모은 저장소는 [ai-found-math](https://github.com/yeohj0710/ai-found-math)예요.

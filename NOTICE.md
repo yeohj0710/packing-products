@@ -7,6 +7,8 @@
 
 Much of this material was written by AI. Where the law gives no copyright in it, there is nothing to license and you may use it freely.
 
+Credit: HyeongJun Yeo (H. J. Yeo), College of Pharmacy, Yonsei University, with a link to https://github.com/yeohj0710/packing-products and a note of what you changed.
+
 Not covered:
 
 - **Timestamp files** `archive/cacert.pem`, `archive/tsa.crt` and `archive/manifest.tsr` come from the timestamp service FreeTSA.
